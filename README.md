@@ -4,6 +4,10 @@ This repository executes batches of cookie pick-and-place in the A3 dual-arm MuJ
 
 The batch sequence comes from the caller. Within each batch, the executor sets the jaw aperture, approaches, aligns, descends, closes with force feedback, lifts, carries, aligns to the tray, lowers, releases, and retreats. It stops the episode if a motion or grasp guard rejects a step.
 
+## Agentic packing harness
+
+The [A3 packing harness](vla_platform/README.md) connects visual planning, local motion execution, and RGB-D placement verification in the same rollout. It includes the six benchmark scenarios and supports Bailian or SiliconFlow as the model provider.
+
 ## Geometry modes
 
 | Mode | Geometry input |
